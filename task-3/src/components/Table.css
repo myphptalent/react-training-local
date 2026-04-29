@@ -1,0 +1,14 @@
+.custom-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.custom-table th,
+.custom-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.custom-table th {
+  background: #f4f4f4;
+}

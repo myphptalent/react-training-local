@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@layer theme {
+  --color-background: #0f172a;
+  --color-surface: #1e293b;
+  --color-primary: #3b82f6;
+  --color-secondary: #8b5cf6;
+}
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  body {
+    @apply m-0 bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+  }
+
+  h1 {
+    @apply text-center text-4xl font-bold mt-8 mb-4 bg-gradient-to-r from-blue-400 to-purple-500 bg-clip-text text-transparent;
+  }
+}

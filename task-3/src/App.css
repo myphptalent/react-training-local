@@ -1,0 +1,9 @@
+.container {
+  padding: 20px;
+  font-family: Arial;
+}
+
+button {
+  margin: 10px 0;
+  padding: 8px 12px;
+}
